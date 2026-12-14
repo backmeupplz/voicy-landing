@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Voicy: расшифровка голосовых сообщений в Telegram</title>
-    <meta name="description" content="Добавьте @voicybot в группу Telegram, и он превратит каждое голосовое сообщение в текст, чтобы никому не приходилось нажимать play." />
+    <meta name="description" content="Добавьте @voicybot в группу Telegram, и он будет превращать каждое голосовое сообщение в текст, чтобы никому не приходилось включать запись." />
     <link rel="canonical" href="https://voicybot.com/ru/" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232aabee'/%3E%3Cpath d='M8 13v6M12 10v12M16 7v18M20 10v12M24 13v6' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
     <link rel="alternate" hreflang="en" href="https://voicybot.com/" />
@@ -13,21 +13,28 @@
     <link rel="alternate" hreflang="es" href="https://voicybot.com/es/" />
     <link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/" />
     <link rel="alternate" hreflang="de" href="https://voicybot.com/de/" />
+    <link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/" />
     <link rel="alternate" hreflang="x-default" href="https://voicybot.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://voicybot.com/ru/" />
     <meta property="og:site_name" content="Voicy" />
     <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="tr_TR" />
     <meta property="og:title" content="Voicy: расшифровка голосовых сообщений в Telegram" />
-    <meta property="og:description" content="Добавьте @voicybot в группу Telegram, и он превратит каждое голосовое сообщение в текст, чтобы никому не приходилось нажимать play." />
-    <meta property="og:image" content="https://voicybot.com/og.png" />
+    <meta property="og:description" content="Добавьте @voicybot в группу Telegram, и он будет превращать каждое голосовое сообщение в текст, чтобы никому не приходилось включать запись." />
+    <meta property="og:image" content="https://voicybot.com/og/ru.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Voicy превращает голосовые сообщения Telegram в текст" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Voicy: расшифровка голосовых сообщений в Telegram" />
-    <meta name="twitter:description" content="Добавьте @voicybot в группу Telegram, и он превратит каждое голосовое сообщение в текст, чтобы никому не приходилось нажимать play." />
-    <meta name="twitter:image" content="https://voicybot.com/og.png" />
+    <meta name="twitter:description" content="Добавьте @voicybot в группу Telegram, и он будет превращать каждое голосовое сообщение в текст, чтобы никому не приходилось включать запись." />
+    <meta name="twitter:image" content="https://voicybot.com/og/ru.jpg" />
     <meta name="twitter:image:alt" content="Voicy превращает голосовые сообщения Telegram в текст" />
     <style>
       :root {
@@ -161,29 +168,31 @@
         font-size: 0.9rem;
         color: var(--muted);
       }
+      h1, h2, h3, p { overflow-wrap: break-word; }
     </style>
     <script defer src="https://lumen.borodutch.com/l.js"></script>
     <script type="application/ld+json">
-    {
-     "@context": "https://schema.org",
-     "@type": "SoftwareApplication",
-     "name": "Voicy",
-     "alternateName": "@voicybot",
-     "url": "https://voicybot.com/ru/",
-     "description": "Бот для Telegram, который превращает голосовые сообщения и аудиофайлы в текст в личных и групповых чатах.",
-     "applicationCategory": "CommunicationApplication",
-     "operatingSystem": "Telegram",
-     "image": "https://voicybot.com/og.png",
-     "author": {
-      "@type": "Person",
-      "name": "Nikita Kolmogorov",
-      "url": "https://borodutch.com"
-     },
-     "sameAs": [
-      "https://t.me/voicybot",
-      "https://github.com/backmeupplz/voicy"
-     ]
-    }
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "inLanguage": "ru",
+ "name": "Voicy",
+ "alternateName": "@voicybot",
+ "url": "https://voicybot.com/ru/",
+ "description": "Бот для Telegram, который превращает голосовые сообщения и аудиофайлы в текст в личных и групповых чатах.",
+ "applicationCategory": "CommunicationApplication",
+ "operatingSystem": "Telegram",
+ "image": "https://voicybot.com/og/ru.jpg",
+ "author": {
+  "@type": "Person",
+  "name": "Nikita Kolmogorov",
+  "url": "https://borodutch.com"
+ },
+ "sameAs": [
+  "https://t.me/voicybot",
+  "https://github.com/backmeupplz/voicy"
+ ]
+}
     </script>
   </head>
   <body>
@@ -193,24 +202,24 @@
         <path d="M8 13v6M12 10v12M16 7v18M20 10v12M24 13v6" />
       </svg>
       <h1>Voicy</h1>
-      <p>Добавьте <a href="https://t.me/voicybot">@voicybot</a> в группу Telegram, и он будет отвечать текстом на каждое голосовое сообщение, чтобы никому не приходилось отвлекаться и нажимать воспроизведение.</p>
+      <p>Добавьте <a href="https://t.me/voicybot">@voicybot</a> в группу Telegram, и он будет отвечать текстом на каждое голосовое сообщение, чтобы никому не приходилось отвлекаться и включать запись.</p>
       <a class="button" href="https://t.me/voicybot?start=vl1-ru-web">Открыть в Telegram</a>
       <section class="faq" aria-labelledby="faq">
         <h2 id="faq">Вопросы</h2>
         <h3>Как превратить голосовые сообщения Telegram в текст?</h3>
-        <p>Перешлите или отправьте голосовое сообщение боту <a href="https://t.me/voicybot">@voicybot</a> в личном чате либо добавьте его в группу, и он пришлёт расшифровку. В <a href="/voice-message-to-text/">пошаговом руководстве</a> (на английском) разобраны личные чаты, настройка групп и поддерживаемые аудиофайлы.</p>
+        <p>Перешлите или отправьте голосовое сообщение боту <a href="https://t.me/voicybot">@voicybot</a> в личном чате либо добавьте его в группу, и он пришлёт расшифровку. В <a href="/ru/voice-message-to-text/">пошаговом руководстве</a> разобраны личные чаты, настройка групп и поддерживаемые аудиофайлы.</p>
         <h3>Как это работает в группах?</h3>
-        <p>В группе Voicy может автоматически расшифровывать каждое голосовое сообщение или ждать, пока кто-нибудь не ответит на него командой /transcribe. Команда /transcribe_all переключает эти два режима, а /silent оставляет только расшифровку без служебных ответов.</p>
+        <p>В группе Voicy может автоматически расшифровывать каждое голосовое сообщение или ждать, пока кто-нибудь не ответит на него командой /transcribe. Команда /transcribe_all переключает эти два режима, а /silent оставляет только расшифровку без статусных сообщений.</p>
         <h3>Что он умеет расшифровывать?</h3>
-        <p>Голосовые сообщения и аудиофайлы .ogg, .flac, .wav и .mp3 до 100 МБ. Голосовые работают сразу, а для аудиофайлов кто-то должен сначала отправить в этом чате команду /files. Всё работает на наших собственных серверах на базе Whisper — открытой модели распознавания речи, охватывающей около 100 языков.</p>
+        <p>Голосовые сообщения и аудиофайлы .ogg, .flac, .wav и .mp3 размером до 100 МБ. Голосовые работают сразу, а для аудиофайлов нужно сначала отправить в этом чате команду /files. Всё работает на наших собственных серверах с открытой моделью распознавания речи Whisper — она поддерживает около 100 языков.</p>
         <h3>Сколько это стоит?</h3>
-        <p>Запуск Whisper на GPU стоит денег, поэтому каждый чат активируется разовым пожертвованием через Telegram Stars или картой. Отправьте /donate в чате, который хотите включить (пожертвование действует на один чат, поэтому каждая группа активируется отдельно). Подписчики <a href="https://t.me/golden_borodutch">@golden_borodutch</a> получают 50 бесплатных расшифровок.</p>
-        <h3>Открытый ли у него код?</h3>
+        <p>Работа Whisper на GPU стоит денег, поэтому каждый чат активируется единоразовым донатом через Telegram Stars или картой. Отправьте /donate в чате, который хотите включить (донат действует на один чат, поэтому каждая группа активируется отдельно). Подписчики <a href="https://t.me/golden_borodutch">@golden_borodutch</a> получают 50 бесплатных расшифровок.</p>
+        <h3>У бота открытый код?</h3>
         <p>Да. И сам бот, и воркер распознавания речи опубликованы под лицензией MIT на <a href="https://github.com/backmeupplz/voicy">GitHub</a>.</p>
       </section>
     </main>
     <footer>
-      <nav class="langs" aria-label="Язык"><a href="/" hreflang="en" lang="en">English</a> · <a href="/ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a> · <a href="/uk/" hreflang="uk" lang="uk">Українська</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a></nav>
+      <nav class="langs" aria-label="Язык"><a href="/" hreflang="en" lang="en">English</a> · <a href="/ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a> · <a href="/uk/" hreflang="uk" lang="uk">Українська</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
       <a href="https://github.com/backmeupplz/voicy">Открытый код</a> · Статистика на <a href="https://borodutch.com">borodutch.com</a>
     </footer>
   </body>

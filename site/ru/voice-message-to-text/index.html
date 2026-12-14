@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Голосовые сообщения Telegram в текст через @voicybot (до 100 МБ)</title>
+    <meta name="description" content="Отправьте голосовое или видеосообщение @voicybot либо добавьте бота в группу. Whisper понимает ~100 языков, файлы до 100 МБ, единоразовый донат от $6.99." />
+    <link rel="canonical" href="https://voicybot.com/ru/voice-message-to-text/" />
+    <link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/" />
+    <link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/" />
+    <link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/" />
+    <link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/" />
+    <link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/" />
+    <link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/" />
+    <link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/" />
+    <link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232aabee'/%3E%3Cpath d='M8 13v6M12 10v12M16 7v18M20 10v12M24 13v6' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://voicybot.com/ru/voice-message-to-text/" />
+    <meta property="og:site_name" content="Voicy" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:title" content="Голосовые сообщения Telegram в текст через @voicybot (до 100 МБ)" />
+    <meta property="og:description" content="Отправьте голосовое или видеосообщение @voicybot либо добавьте бота в группу. Whisper понимает ~100 языков, файлы до 100 МБ, единоразовый донат от $6.99." />
+    <meta property="og:image" content="https://voicybot.com/og/ru.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Voicy превращает голосовые сообщения Telegram в текст" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Голосовые сообщения Telegram в текст через @voicybot (до 100 МБ)" />
+    <meta name="twitter:description" content="Отправьте голосовое или видеосообщение @voicybot либо добавьте бота в группу. Whisper понимает ~100 языков, файлы до 100 МБ, единоразовый донат от $6.99." />
+    <meta name="twitter:image" content="https://voicybot.com/og/ru.jpg" />
+    <meta name="twitter:image:alt" content="Voicy превращает голосовые сообщения Telegram в текст" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1c1c1e;
+        --muted: #6e6e73;
+        /* Telegram blue for the logo; text and the button need a darker blue to read on white (4.7:1) */
+        --brand: #2aabee;
+        --accent: #0a7ab8;
+        --button: #0a7ab8;
+        --accent-text: #ffffff;
+        color-scheme: light dark;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111214;
+          --text: #f2f2f7;
+          --muted: #98989f;
+          --accent: #2aabee;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--bg);
+        color: var(--text);
+        font: 18px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        max-width: 34rem;
+        margin: 0 auto;
+        padding: 3rem 1rem;
+        text-align: center;
+      }
+
+      .logo {
+        width: 72px;
+        height: 72px;
+      }
+
+      .logo rect {
+        fill: var(--brand);
+      }
+
+      .logo path {
+        stroke: #fff;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+      }
+
+      h1 {
+        margin: 1rem 0 0.5rem;
+        font-size: 2.5rem;
+        line-height: 1.1;
+      }
+
+      p {
+        margin: 0 0 2rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .button {
+        display: inline-block;
+        padding: 0.8rem 1.6rem;
+        border-radius: 999px;
+        background: var(--button);
+        color: var(--accent-text);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .button:hover {
+        filter: brightness(1.08);
+      }
+
+      .faq {
+        width: 100%;
+        margin-top: 3.5rem;
+        text-align: left;
+      }
+
+      .faq h2 {
+        margin: 0 0 0.5rem;
+        font-size: 1.5rem;
+      }
+
+      .faq h3 {
+        margin: 1.5rem 0 0.25rem;
+        font-size: 1.05rem;
+      }
+
+      .faq p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .faq a {
+        text-decoration: underline;
+      }
+
+      .langs {
+        margin-bottom: 0.75rem;
+      }
+
+      .langs a[aria-current] {
+        color: var(--text);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      footer {
+        padding: 1.5rem 1rem;
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .doc {
+        justify-content: flex-start;
+        align-items: stretch;
+        max-width: 42rem;
+        text-align: left;
+      }
+
+      .doc h1 {
+        font-size: 2.1rem;
+        margin-top: 0;
+      }
+
+      .doc h2 {
+        margin: 2.5rem 0 0.5rem;
+        font-size: 1.5rem;
+      }
+
+      .doc h3 {
+        margin: 1.5rem 0 0.25rem;
+        font-size: 1.05rem;
+      }
+
+      .doc p,
+      .doc li {
+        margin: 0 0 1rem;
+      }
+
+      .doc ol,
+      .doc ul {
+        padding-left: 1.4rem;
+      }
+
+      .doc code,
+      .doc pre {
+        font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+
+      .doc pre {
+        overflow-x: auto;
+        padding: 0.8rem 1rem;
+        border-radius: 8px;
+        background: rgba(127, 127, 127, 0.14);
+      }
+
+      .doc .button {
+        align-self: flex-start;
+      }
+
+      .meta {
+        color: var(--muted);
+      }
+
+      table {
+        width: 100%;
+        margin: 0 0 1.5rem;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        padding: 0.5rem 0.6rem;
+        border-bottom: 1px solid rgba(127, 127, 127, 0.35);
+        text-align: left;
+      }
+
+      @media (max-width: 720px) {
+        thead {
+          position: absolute;
+          left: -9999px;
+        }
+
+        tr {
+          display: block;
+          padding: 0.6rem 0;
+          border-bottom: 1px solid rgba(127, 127, 127, 0.35);
+        }
+
+        td {
+          display: flex;
+          justify-content: space-between;
+          gap: 1rem;
+          padding: 0.2rem 0;
+          border: 0;
+        }
+
+        td::before {
+          content: attr(data-label);
+          color: var(--muted);
+        }
+
+        td:first-child {
+          font-weight: 600;
+        }
+
+        td:first-child::before {
+          content: '';
+        }
+      }
+      h1, h2, h3, p, li, td { overflow-wrap: break-word; }
+    </style>
+    <script defer src="https://lumen.borodutch.com/l.js"></script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Как превратить голосовое сообщение Telegram в текст",
+ "description": "Отправьте голосовое или видеосообщение @voicybot либо добавьте бота в группу. Whisper понимает ~100 языков, файлы до 100 МБ, единоразовый донат от $6.99.",
+ "url": "https://voicybot.com/ru/voice-message-to-text/",
+ "image": "https://voicybot.com/og/ru.jpg",
+ "datePublished": "2026-11-05",
+ "dateModified": "2026-11-26",
+ "inLanguage": "ru",
+ "author": {
+  "@type": "Person",
+  "name": "Nikita Kolmogorov",
+  "url": "https://borodutch.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Voicy",
+  "url": "https://voicybot.com/ru/"
+ },
+ "mainEntityOfPage": "https://voicybot.com/ru/voice-message-to-text/"
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ru",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Можно ли превратить голосовое сообщение Telegram в текст, ничего не устанавливая?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Да. Voicy работает прямо внутри Telegram и не требует установки: перешлите голосовое или круглое видеосообщение боту @voicybot, добавьте его в группу или ответьте на голосовое в другом чате упоминанием @voicybot через Telegram Guest Mode."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Как переводить голосовые сообщения в текст в групповом чате?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Добавьте @voicybot в группу. В новых группах бот по умолчанию автоматически расшифровывает каждое входящее голосовое сообщение; отправьте /transcribe_all, чтобы переключиться в режим расшифровки по запросу, когда Voicy ждёт ответа командой /transcribe."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Какие файлы Voicy умеет превращать в текст?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Голосовые сообщения, круглые видеосообщения, аудио- и видеофайлы, а также документы с 27 распространёнными аудио- и видеорасширениями, включая .ogg, .opus, .mp3, .m4a, .flac, .wav, .mp4 и .mov, размером до 100 МБ (104 857 600 байт). Обработка аудиофайлов, видео и документов в новом чате выключена, пока кто-нибудь не отправит /files, а голосовые и видеосообщения работают сразу."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Voicy платный?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Voicy не бесплатный, потому что Whisper работает на наших собственных GPU. Каждый чат активируется единоразовым донатом через /donate (от 300 Telegram Stars, от $6.99 картой через Stripe или токенами на borodutch.eth). Подписчики @golden_borodutch получают по 50 бесплатных расшифровок на пользователя до активации чата."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Насколько точна расшифровка?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Voicy использует открытую модель Whisper (large-v3), которая автоматически определяет около 100 разговорных языков, и помечает черновые ответы, пока аудио ещё обрабатывается. Мы не публиковали замеры точности, поэтому имена и числа лучше сверять с оригинальной записью."
+   }
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Voicy",
+   "item": "https://voicybot.com/ru/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Как превратить голосовое сообщение Telegram в текст",
+   "item": "https://voicybot.com/ru/voice-message-to-text/"
+  }
+ ]
+}
+    </script>
+  </head>
+  <body>
+    <main class="doc">
+      <p class="meta"><a href="/ru/">Voicy</a> / Руководство</p>
+      <h1>Как превратить голосовое сообщение Telegram в текст</h1>
+      <p>Перешлите любое голосовое или круглое видеосообщение боту <a href="https://t.me/voicybot?start=vl1-ru-web">@voicybot</a> в Telegram, добавьте бота в групповой чат или ответьте на голосовое в другом чате упоминанием <code>@voicybot</code>. Voicy использует Whisper (<code>large-v3</code>) на наших собственных GPU, автоматически определяет около 100 разговорных языков, принимает медиафайлы размером до 100 МБ (104 857 600 байт) и разбивает расшифровки длиннее 4 000 символов на несколько сообщений подряд. Аудио, видео и медиафайлы, отправленные как документ, тоже поддерживаются, если включить их командой <code>/files</code>.</p>
+      <p>Проверено 26 ноября 2026 года по исходному коду Voicy: бот не бесплатный, потому что мы сами оплачиваем GPU для распознавания речи. Каждый чат активируется единоразовым донатом через <code>/donate</code> (от 300 Telegram Stars, от $6.99 картой или в токенах), а подписчики <a href="https://t.me/golden_borodutch">@golden_borodutch</a> сначала получают по 50 бесплатных расшифровок на пользователя. В отличие от встроенной кнопки расшифровки в Telegram Premium, Voicy автоматически переводит в текст каждое голосовое в группе, работает с аудио- и видеофайлами до 100 МБ, а его код открыт под лицензией MIT.</p>
+      <a class="button" href="https://t.me/voicybot?start=vl1-ru-web">Открыть в Telegram</a>
+
+      <h2 id="private">В личном чате</h2>
+      <ol>
+        <li>Откройте <a href="https://t.me/voicybot?start=vl1-ru-web">@voicybot</a> в Telegram и нажмите «Запустить».</li>
+        <li>Запишите или перешлите голосовое либо круглое видеосообщение. Чтобы расшифровывать аудио, видео или медиафайлы, отправленные как документ, сначала отправьте команду <code>/files</code> — в новых чатах обработка файлов по умолчанию выключена.</li>
+        <li>Voicy отправляет статусное сообщение, по мере работы Whisper обновляет его черновым текстом, а затем заменяет на итоговую расшифровку. Если текст длиннее 4 000 символов, продолжение приходит следующими сообщениями.</li>
+        <li>Если чат ещё не активирован (и вы не используете лимит в 50 расшифровок за подписку на <code>@golden_borodutch</code>), Voicy пришлёт инструкцию по активации. Отправьте <code>/donate</code> в любой момент, чтобы открыть кнопки оплаты.</li>
+      </ol>
+
+      <h2 id="group">В групповом чате</h2>
+      <ol>
+        <li>Добавьте @voicybot в группу.</li>
+        <li>В новых группах автоматическая расшифровка включена сразу, поэтому Voicy переводит в текст каждое входящее голосовое и видеосообщение. Отправьте <code>/transcribe_all</code>, если хотите переключиться на ручной режим, и отправьте команду ещё раз, чтобы снова включить автоматический.</li>
+        <li>В ручном режиме ответьте командой <code>/transcribe</code> на любое голосовое, видеосообщение либо поддерживаемый аудио- или видеофайл, чтобы расшифровать только это сообщение.</li>
+        <li>Команда <code>/silent</code> убирает статусные сообщения и таймкоды (в этом режиме бот также молчит, если в записи не найдена речь), <code>/lock</code> разрешает команды бота только админам группы, а <code>/promos off</code> позволяет админам отключить редкую кнопку с нашими другими ботами (она появляется не чаще раза в неделю на группу).</li>
+      </ol>
+      <p>Активация привязана к конкретному чату, поэтому для включения группы отправьте <code>/donate</code> прямо в ней.</p>
+
+      <h2 id="mention">В чате, куда Voicy не добавлен</h2>
+      <p>Ответьте упоминанием <code>@voicybot</code> на голосовое, видеосообщение либо поддерживаемый аудио- или видеофайл. Voicy ответит прямо в этом чате через Telegram Guest Mode, даже если команду <code>/files</code> там никогда не запускали. В Guest Mode помещается одно сообщение длиной до 4 000 символов: если расшифровка длиннее, Voicy обрежет конец и предложит добавить бота в чат или написать ему напрямую, чтобы получить полный текст.</p>
+
+      <h2 id="files">Что принимает Voicy</h2>
+      <table>
+        <thead>
+          <tr><th>Тип</th><th>Принимается</th><th>Нужна команда /files</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Голосовое сообщение</td><td data-label="Принимается">Да</td><td data-label="Нужна команда /files">Нет</td></tr>
+          <tr><td>Видеосообщение (кружок)</td><td data-label="Принимается">Да</td><td data-label="Нужна команда /files">Нет</td></tr>
+          <tr><td>Аудиофайл</td><td data-label="Принимается">Да</td><td data-label="Нужна команда /files">Да</td></tr>
+          <tr><td>Видео</td><td data-label="Принимается">Да</td><td data-label="Нужна команда /files">Да</td></tr>
+          <tr><td>Документ (.ogg, .mp3, .m4a, .opus, .mp4 и подобные)</td><td data-label="Принимается">Да</td><td data-label="Нужна команда /files">Да</td></tr>
+          <tr><td>Документ (.pdf, .txt, .zip)</td><td data-label="Принимается">Нет</td><td data-label="Нужна команда /files">Неприменимо</td></tr>
+          <tr><td>Фото или текст</td><td data-label="Принимается">Нет</td><td data-label="Нужна команда /files">Неприменимо</td></tr>
+        </tbody>
+      </table>
+      <p>Поддерживаемые расширения (всего 27): .3gp, .3gpp, .aac, .aif, .aifc, .aiff, .amr, .avi, .flac, .m4a, .m4b, .m4v, .mka, .mkv, .mov, .mp3, .mp4, .mpeg, .mpg, .oga, .ogg, .opus, .wav, .wave, .weba, .webm и .wma. Документ без одного из этих расширений всё равно подойдёт, если Telegram передаёт для него MIME-тип <code>audio/*</code>, <code>video/*</code>, <code>application/ogg</code> или <code>application/mp4</code>. В новых чатах расшифровка файлов выключена, чтобы чаты с музыкой не заваливало расшифровками; команда <code>/files</code> включает или выключает этот режим. Если ответить на поддерживаемый файл командой <code>/transcribe</code> или упомянуть <code>@voicybot</code> в Guest Mode, бот расшифрует его в любом случае.</p>
+
+      <h2 id="limits">Ограничения, о которых стоит знать</h2>
+      <ul>
+        <li><strong>Размер файла:</strong> до 100 МБ (104 857 600 байт). При размере 104 857 601 байт Voicy отклоняет файл и отвечает, что файлы больше 100 МБ не поддерживаются.</li>
+        <li><strong>Длина расшифровки:</strong> обычные ответы разбиваются на части по 4 000 символов. В Guest Mode ответ ограничен одним сообщением на 4 000 символов.</li>
+        <li><strong>Очередь:</strong> в неактивированном чате в очереди может одновременно стоять до 10 активных задач; на одиннадцатую бот ответит, что очередь переполнена, пока предыдущие сообщения не будут готовы. На активированные чаты (и запросы пользователей с активированным личным чатом) это ограничение не распространяется, а одновременные дубликаты одного и того же файла Telegram объединяются в одну задачу.</li>
+        <li><strong>Кэш и очистка:</strong> при повторной отправке того же файла Telegram в течение 10 дней бот сразу возвращает сохранённую расшифровку из кэша, не запуская Whisper заново (и не списывая одну из 50 бесплатных расшифровок). На воркере скачанный медиафайл и файл с текстом удаляются с диска сразу после отправки результата.</li>
+        <li><strong>Языки:</strong> команда <code>/language</code> меняет язык интерфейса бота (доступно 6 вариантов: английский, немецкий, испанский, португальский, русский и украинский). Разговорный язык Whisper всегда определяет автоматически примерно из 100 языков; команды для ручного выбора языка распознавания нет.</li>
+      </ul>
+
+      <h2 id="cost">Сколько это стоит</h2>
+      <p>Поскольку распознавание речи работает на наших собственных GPU-воркерах, а не на бесплатном тарифе стороннего сервиса, для активации каждого чата нужен единоразовый донат. Отправьте <code>/donate</code> в чате, который хотите включить: встроенные кнопки предлагают оплату через Telegram Stars (300, 500 или 1 000 Stars) и картой через Stripe ($6.99, $9.99, $12.99 или $15.99). Можно также указать любую сумму для оплаты картой от $6.99 командой вроде <code>/donate 15.69</code> либо отправить токены на сумму не меньше $6.99 на адрес <code>borodutch.eth</code>. Донат активирует только один чат, поэтому личный чат и группа включаются отдельно. Подписчики <a href="https://t.me/golden_borodutch">@golden_borodutch</a> получают по 50 бесплатных расшифровок на пользователя до активации чата.</p>
+
+      <h2 id="tested">Что и как было проверено</h2>
+      <p class="meta">Проверено 26 ноября 2026 года по исходному коду Voicy на коммите 010c0c3 (main) в Node.js v22.23.5.</p>
+      <p>Я изучил обработчики сообщений бота, значения по умолчанию в схеме чата, код активации донатов, логику очистки на воркере и английские строки интерфейса, а затем запустил собственные TypeScript-функции проверок и форматирования Voicy в Node.js v22.23.5: прогнал 15 тестовых сообщений через <code>transcribableMediaFromMessage</code> (документ <code>x.OGG</code> и документ с MIME-типом <code>audio/ogg</code> прошли проверку, а <code>x.pdf</code>, <code>x.txt</code>, <code>a.zip</code> и обычный текст были проигнорированы), проверил точный порог в байтах в <code>isMediaTooLarge</code> (104 857 600 — принято, 104 857 601 — отклонено) и протестировал <code>splitTelegramText</code> вместе с <code>transcriptTextFromParts</code> на текстах длиной 4 000 и 4 001 символ с таймкодами и без них (в тихом режиме). Реальное аудио боту <code>@voicybot</code> с этой машины я не отправлял, поэтому время обработки и точность распознавания слов здесь не замерялись. Все проверенные файлы открыты в <a href="https://github.com/backmeupplz/voicy">репозитории на GitHub</a>.</p>
+
+      <h2 id="faq">Вопросы</h2>
+      <h3>Можно ли превратить голосовое сообщение Telegram в текст, ничего не устанавливая?</h3>
+      <p>Да. Voicy работает прямо внутри Telegram и не требует установки: перешлите голосовое или круглое видеосообщение боту @voicybot, добавьте его в группу или ответьте на голосовое в другом чате упоминанием @voicybot через Telegram Guest Mode.</p>
+      <h3>Как переводить голосовые сообщения в текст в групповом чате?</h3>
+      <p>Добавьте @voicybot в группу. В новых группах бот по умолчанию автоматически расшифровывает каждое входящее голосовое сообщение; отправьте /transcribe_all, чтобы переключиться в режим расшифровки по запросу, когда Voicy ждёт ответа командой /transcribe.</p>
+      <h3>Какие файлы Voicy умеет превращать в текст?</h3>
+      <p>Голосовые сообщения, круглые видеосообщения, аудио- и видеофайлы, а также документы с 27 распространёнными аудио- и видеорасширениями, включая .ogg, .opus, .mp3, .m4a, .flac, .wav, .mp4 и .mov, размером до 100 МБ (104 857 600 байт). Обработка аудиофайлов, видео и документов в новом чате выключена, пока кто-нибудь не отправит /files, а голосовые и видеосообщения работают сразу.</p>
+      <h3>Voicy платный?</h3>
+      <p>Voicy не бесплатный, потому что Whisper работает на наших собственных GPU. Каждый чат активируется единоразовым донатом через /donate (от 300 Telegram Stars, от $6.99 картой через Stripe или токенами на borodutch.eth). Подписчики @golden_borodutch получают по 50 бесплатных расшифровок на пользователя до активации чата.</p>
+      <h3>Насколько точна расшифровка?</h3>
+      <p>Voicy использует открытую модель Whisper (large-v3), которая автоматически определяет около 100 разговорных языков, и помечает черновые ответы, пока аудио ещё обрабатывается. Мы не публиковали замеры точности, поэтому имена и числа лучше сверять с оригинальной записью.</p>
+    </main>
+    <footer>
+      <nav class="langs" aria-label="Язык"><a href="/voice-message-to-text/" hreflang="en" lang="en">English</a> · <a href="/ru/voice-message-to-text/" hreflang="ru" lang="ru" aria-current="page">Русский</a> · <a href="/uk/voice-message-to-text/" hreflang="uk" lang="uk">Українська</a> · <a href="/es/voice-message-to-text/" hreflang="es" lang="es">Español</a> · <a href="/pt/voice-message-to-text/" hreflang="pt" lang="pt">Português</a> · <a href="/de/voice-message-to-text/" hreflang="de" lang="de">Deutsch</a> · <a href="/tr/voice-message-to-text/" hreflang="tr" lang="tr">Türkçe</a></nav>
+      <a href="/ru/">Главная Voicy</a> · <a href="https://github.com/backmeupplz/voicy">Открытый код</a> · Статистика на <a href="https://borodutch.com">borodutch.com</a>
+    </footer>
+  </body>
+</html>

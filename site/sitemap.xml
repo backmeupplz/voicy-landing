@@ -1,10 +1,171 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://voicybot.com/</loc></url>
-  <url><loc>https://voicybot.com/voice-message-to-text/</loc></url>
-  <url><loc>https://voicybot.com/ru/</loc></url>
-  <url><loc>https://voicybot.com/uk/</loc></url>
-  <url><loc>https://voicybot.com/es/</loc></url>
-  <url><loc>https://voicybot.com/pt/</loc></url>
-  <url><loc>https://voicybot.com/de/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://voicybot.com/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/ru/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/uk/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/es/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/pt/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/de/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/tr/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/ru/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/uk/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/es/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/pt/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/de/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
+  <url>
+    <loc>https://voicybot.com/tr/voice-message-to-text/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/"/>
+  </url>
 </urlset>

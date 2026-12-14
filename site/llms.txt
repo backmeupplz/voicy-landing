@@ -9,4 +9,15 @@ Speech recognition runs on Voicy's own GPUs with open-source Whisper (large-v3),
 - [Open @voicybot in Telegram](https://t.me/voicybot)
 - [Telegram voice message to text with @voicybot (up to 100 MB)](https://voicybot.com/voice-message-to-text/): private chats, groups, Guest Mode, accepted files, limits and cost
 - [Source code](https://github.com/backmeupplz/voicy)
-- Translations of this page: [Русский](https://voicybot.com/ru/), [Українська](https://voicybot.com/uk/), [Español](https://voicybot.com/es/), [Português](https://voicybot.com/pt/), [Deutsch](https://voicybot.com/de/)
+- Translations of the home page: [Русский](https://voicybot.com/ru/), [Українська](https://voicybot.com/uk/), [Español](https://voicybot.com/es/), [Português](https://voicybot.com/pt/), [Deutsch](https://voicybot.com/de/), [Türkçe](https://voicybot.com/tr/)
+
+## Guide translations
+
+The voice-message-to-text guide is also available in these languages:
+
+- [Русский](https://voicybot.com/ru/voice-message-to-text/): Голосовые сообщения Telegram в текст через @voicybot (до 100 МБ)
+- [Українська](https://voicybot.com/uk/voice-message-to-text/): Голосові повідомлення Telegram у текст через @voicybot (до 100 МБ)
+- [Español](https://voicybot.com/es/voice-message-to-text/): Mensajes de voz de Telegram a texto con @voicybot (hasta 100 MB)
+- [Português](https://voicybot.com/pt/voice-message-to-text/): Mensagem de voz do Telegram em texto com @voicybot (até 100 MB)
+- [Deutsch](https://voicybot.com/de/voice-message-to-text/): Telegram-Sprachnachrichten als Text mit @voicybot (bis 100 MB)
+- [Türkçe](https://voicybot.com/tr/voice-message-to-text/): Telegram'da @voicybot ile sesli iletiyi metne dönüştürme (100 MB'a kadar)

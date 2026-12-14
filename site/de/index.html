@@ -13,21 +13,28 @@
     <link rel="alternate" hreflang="es" href="https://voicybot.com/es/" />
     <link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/" />
     <link rel="alternate" hreflang="de" href="https://voicybot.com/de/" />
+    <link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/" />
     <link rel="alternate" hreflang="x-default" href="https://voicybot.com/" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://voicybot.com/de/" />
     <meta property="og:site_name" content="Voicy" />
     <meta property="og:locale" content="de_DE" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="tr_TR" />
     <meta property="og:title" content="Voicy: Telegram-Sprachnachrichten als Text" />
     <meta property="og:description" content="Füge @voicybot zu einer Telegram-Gruppe hinzu und er wandelt jede Sprachnachricht in Text um, damit niemand auf Play drücken muss." />
-    <meta property="og:image" content="https://voicybot.com/og.png" />
+    <meta property="og:image" content="https://voicybot.com/og/de.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Voicy wandelt Telegram-Sprachnachrichten in Text um" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Voicy: Telegram-Sprachnachrichten als Text" />
     <meta name="twitter:description" content="Füge @voicybot zu einer Telegram-Gruppe hinzu und er wandelt jede Sprachnachricht in Text um, damit niemand auf Play drücken muss." />
-    <meta name="twitter:image" content="https://voicybot.com/og.png" />
+    <meta name="twitter:image" content="https://voicybot.com/og/de.jpg" />
     <meta name="twitter:image:alt" content="Voicy wandelt Telegram-Sprachnachrichten in Text um" />
     <style>
       :root {
@@ -161,29 +168,31 @@
         font-size: 0.9rem;
         color: var(--muted);
       }
+      h1, h2, h3, p { overflow-wrap: break-word; }
     </style>
     <script defer src="https://lumen.borodutch.com/l.js"></script>
     <script type="application/ld+json">
-    {
-     "@context": "https://schema.org",
-     "@type": "SoftwareApplication",
-     "name": "Voicy",
-     "alternateName": "@voicybot",
-     "url": "https://voicybot.com/de/",
-     "description": "Ein Telegram-Bot, der Sprachnachrichten und Audiodateien in privaten Chats und Gruppen in Text umwandelt.",
-     "applicationCategory": "CommunicationApplication",
-     "operatingSystem": "Telegram",
-     "image": "https://voicybot.com/og.png",
-     "author": {
-      "@type": "Person",
-      "name": "Nikita Kolmogorov",
-      "url": "https://borodutch.com"
-     },
-     "sameAs": [
-      "https://t.me/voicybot",
-      "https://github.com/backmeupplz/voicy"
-     ]
-    }
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "inLanguage": "de",
+ "name": "Voicy",
+ "alternateName": "@voicybot",
+ "url": "https://voicybot.com/de/",
+ "description": "Ein Telegram-Bot, der Sprachnachrichten und Audiodateien in privaten Chats und Gruppen in Text umwandelt.",
+ "applicationCategory": "CommunicationApplication",
+ "operatingSystem": "Telegram",
+ "image": "https://voicybot.com/og/de.jpg",
+ "author": {
+  "@type": "Person",
+  "name": "Nikita Kolmogorov",
+  "url": "https://borodutch.com"
+ },
+ "sameAs": [
+  "https://t.me/voicybot",
+  "https://github.com/backmeupplz/voicy"
+ ]
+}
     </script>
   </head>
   <body>
@@ -193,24 +202,24 @@
         <path d="M8 13v6M12 10v12M16 7v18M20 10v12M24 13v6" />
       </svg>
       <h1>Voicy</h1>
-      <p>Füge <a href="https://t.me/voicybot">@voicybot</a> zu einer Telegram-Gruppe hinzu und er antwortet auf jede Sprachnachricht mit Text, damit niemand anhalten und auf Play drücken muss.</p>
+      <p>Füge <a href="https://t.me/voicybot">@voicybot</a> zu einer Telegram-Gruppe hinzu, und er antwortet auf jede Sprachnachricht mit Text, damit niemand innehalten und auf Play drücken muss.</p>
       <a class="button" href="https://t.me/voicybot?start=vl1-de-web">In Telegram öffnen</a>
       <section class="faq" aria-labelledby="faq">
         <h2 id="faq">Fragen</h2>
         <h3>Wie wandle ich Telegram-Sprachnachrichten in Text um?</h3>
-        <p>Leite eine Sprachnachricht an <a href="https://t.me/voicybot">@voicybot</a> im privaten Chat weiter, sende sie direkt oder füge den Bot zu einer Gruppe hinzu, und er antwortet mit dem Transkript. Die <a href="/voice-message-to-text/">Schritt-für-Schritt-Anleitung</a> (auf Englisch) erklärt private Chats, Gruppeneinstellungen und unterstützte Audiodateien.</p>
-        <h3>Wie funktioniert es in Gruppen?</h3>
+        <p>Sende im privaten Chat eine Sprachnachricht an <a href="https://t.me/voicybot">@voicybot</a>, leite eine weiter oder füge den Bot zu einer Gruppe hinzu, und er antwortet mit dem Transkript. Die <a href="/de/voice-message-to-text/">Schritt-für-Schritt-Anleitung</a> erklärt private Chats, die Einrichtung in Gruppen und unterstützte Audiodateien.</p>
+        <h3>Wie funktioniert Voicy in Gruppen?</h3>
         <p>In einer Gruppe kann Voicy entweder jede Sprachnachricht automatisch transkribieren oder warten, bis jemand mit /transcribe antwortet. Mit /transcribe_all wechselst du zwischen diesen beiden Modi, und mit /silent bekommst du nur das Transkript ohne Statusmeldungen.</p>
-        <h3>Was kann er transkribieren?</h3>
+        <h3>Was kann Voicy transkribieren?</h3>
         <p>Sprachnachrichten sowie .ogg-, .flac-, .wav- und .mp3-Audiodateien bis 100 MB. Sprachnachrichten funktionieren sofort; für Audiodateien muss zuerst jemand /files in diesem Chat senden. Alles läuft auf unseren eigenen Servern mit Whisper, einem Open-Source-Sprachmodell für rund 100 Sprachen.</p>
         <h3>Was kostet es?</h3>
-        <p>Whisper auf GPUs zu betreiben kostet Geld, deshalb wird jeder Chat mit einer einmaligen Spende über Telegram Stars oder Karte aktiviert. Sende /donate in dem Chat, den du freischalten willst (Spenden gelten pro Chat, jede Gruppe wird also einzeln aktiviert). Abonnenten von <a href="https://t.me/golden_borodutch">@golden_borodutch</a> erhalten 50 kostenlose Transkriptionen.</p>
-        <h3>Ist es Open Source?</h3>
+        <p>Whisper auf GPUs zu betreiben kostet Geld, deshalb wird jeder Chat mit einer einmaligen Spende über Telegram Stars oder per Karte aktiviert. Sende /donate in dem Chat, den du aktivieren möchtest (Spenden gelten pro Chat, jede Gruppe wird also einzeln aktiviert). Abonnenten von <a href="https://t.me/golden_borodutch">@golden_borodutch</a> erhalten 50 kostenlose Transkriptionen.</p>
+        <h3>Ist Voicy Open Source?</h3>
         <p>Ja. Sowohl der Bot als auch der Spracherkennungs-Worker stehen unter der MIT-Lizenz auf <a href="https://github.com/backmeupplz/voicy">GitHub</a>.</p>
       </section>
     </main>
     <footer>
-      <nav class="langs" aria-label="Sprache"><a href="/" hreflang="en" lang="en">English</a> · <a href="/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="/uk/" hreflang="uk" lang="uk">Українська</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de" aria-current="page">Deutsch</a></nav>
+      <nav class="langs" aria-label="Sprache"><a href="/" hreflang="en" lang="en">English</a> · <a href="/ru/" hreflang="ru" lang="ru">Русский</a> · <a href="/uk/" hreflang="uk" lang="uk">Українська</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português</a> · <a href="/de/" hreflang="de" lang="de" aria-current="page">Deutsch</a> · <a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
       <a href="https://github.com/backmeupplz/voicy">Open Source</a> · Statistiken auf <a href="https://borodutch.com">borodutch.com</a>
     </footer>
   </body>

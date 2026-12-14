@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Telegram'da @voicybot ile sesli iletiyi metne dönüştürme (100 MB'a kadar)</title>
+    <meta name="description" content="Telegram'da @voicybot'a sesli ileti veya video not gönderin ya da gruba ekleyin. ~100 dilde Whisper, 100 MB'a kadar dosya; tek seferlik bağış $6.99'dan başlar." />
+    <link rel="canonical" href="https://voicybot.com/tr/voice-message-to-text/" />
+    <link rel="alternate" hreflang="en" href="https://voicybot.com/voice-message-to-text/" />
+    <link rel="alternate" hreflang="ru" href="https://voicybot.com/ru/voice-message-to-text/" />
+    <link rel="alternate" hreflang="uk" href="https://voicybot.com/uk/voice-message-to-text/" />
+    <link rel="alternate" hreflang="es" href="https://voicybot.com/es/voice-message-to-text/" />
+    <link rel="alternate" hreflang="pt" href="https://voicybot.com/pt/voice-message-to-text/" />
+    <link rel="alternate" hreflang="de" href="https://voicybot.com/de/voice-message-to-text/" />
+    <link rel="alternate" hreflang="tr" href="https://voicybot.com/tr/voice-message-to-text/" />
+    <link rel="alternate" hreflang="x-default" href="https://voicybot.com/voice-message-to-text/" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232aabee'/%3E%3Cpath d='M8 13v6M12 10v12M16 7v18M20 10v12M24 13v6' stroke='white' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://voicybot.com/tr/voice-message-to-text/" />
+    <meta property="og:site_name" content="Voicy" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uk_UA" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="pt_BR" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:title" content="Telegram'da @voicybot ile sesli iletiyi metne dönüştürme (100 MB'a kadar)" />
+    <meta property="og:description" content="Telegram'da @voicybot'a sesli ileti veya video not gönderin ya da gruba ekleyin. ~100 dilde Whisper, 100 MB'a kadar dosya; tek seferlik bağış $6.99'dan başlar." />
+    <meta property="og:image" content="https://voicybot.com/og/tr.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Voicy, Telegram'daki sesli iletileri metne dönüştürür" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Telegram'da @voicybot ile sesli iletiyi metne dönüştürme (100 MB'a kadar)" />
+    <meta name="twitter:description" content="Telegram'da @voicybot'a sesli ileti veya video not gönderin ya da gruba ekleyin. ~100 dilde Whisper, 100 MB'a kadar dosya; tek seferlik bağış $6.99'dan başlar." />
+    <meta name="twitter:image" content="https://voicybot.com/og/tr.jpg" />
+    <meta name="twitter:image:alt" content="Voicy, Telegram'daki sesli iletileri metne dönüştürür" />
+    <style>
+      :root {
+        --bg: #ffffff;
+        --text: #1c1c1e;
+        --muted: #6e6e73;
+        /* Telegram blue for the logo; text and the button need a darker blue to read on white (4.7:1) */
+        --brand: #2aabee;
+        --accent: #0a7ab8;
+        --button: #0a7ab8;
+        --accent-text: #ffffff;
+        color-scheme: light dark;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #111214;
+          --text: #f2f2f7;
+          --muted: #98989f;
+          --accent: #2aabee;
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: var(--bg);
+        color: var(--text);
+        font: 18px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        max-width: 34rem;
+        margin: 0 auto;
+        padding: 3rem 1rem;
+        text-align: center;
+      }
+
+      .logo {
+        width: 72px;
+        height: 72px;
+      }
+
+      .logo rect {
+        fill: var(--brand);
+      }
+
+      .logo path {
+        stroke: #fff;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+      }
+
+      h1 {
+        margin: 1rem 0 0.5rem;
+        font-size: 2.5rem;
+        line-height: 1.1;
+      }
+
+      p {
+        margin: 0 0 2rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      .button {
+        display: inline-block;
+        padding: 0.8rem 1.6rem;
+        border-radius: 999px;
+        background: var(--button);
+        color: var(--accent-text);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .button:hover {
+        filter: brightness(1.08);
+      }
+
+      .faq {
+        width: 100%;
+        margin-top: 3.5rem;
+        text-align: left;
+      }
+
+      .faq h2 {
+        margin: 0 0 0.5rem;
+        font-size: 1.5rem;
+      }
+
+      .faq h3 {
+        margin: 1.5rem 0 0.25rem;
+        font-size: 1.05rem;
+      }
+
+      .faq p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .faq a {
+        text-decoration: underline;
+      }
+
+      .langs {
+        margin-bottom: 0.75rem;
+      }
+
+      .langs a[aria-current] {
+        color: var(--text);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      footer {
+        padding: 1.5rem 1rem;
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .doc {
+        justify-content: flex-start;
+        align-items: stretch;
+        max-width: 42rem;
+        text-align: left;
+      }
+
+      .doc h1 {
+        font-size: 2.1rem;
+        margin-top: 0;
+      }
+
+      .doc h2 {
+        margin: 2.5rem 0 0.5rem;
+        font-size: 1.5rem;
+      }
+
+      .doc h3 {
+        margin: 1.5rem 0 0.25rem;
+        font-size: 1.05rem;
+      }
+
+      .doc p,
+      .doc li {
+        margin: 0 0 1rem;
+      }
+
+      .doc ol,
+      .doc ul {
+        padding-left: 1.4rem;
+      }
+
+      .doc code,
+      .doc pre {
+        font: 0.9em ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      }
+
+      .doc pre {
+        overflow-x: auto;
+        padding: 0.8rem 1rem;
+        border-radius: 8px;
+        background: rgba(127, 127, 127, 0.14);
+      }
+
+      .doc .button {
+        align-self: flex-start;
+      }
+
+      .meta {
+        color: var(--muted);
+      }
+
+      table {
+        width: 100%;
+        margin: 0 0 1.5rem;
+        border-collapse: collapse;
+      }
+
+      th,
+      td {
+        padding: 0.5rem 0.6rem;
+        border-bottom: 1px solid rgba(127, 127, 127, 0.35);
+        text-align: left;
+      }
+
+      @media (max-width: 720px) {
+        thead {
+          position: absolute;
+          left: -9999px;
+        }
+
+        tr {
+          display: block;
+          padding: 0.6rem 0;
+          border-bottom: 1px solid rgba(127, 127, 127, 0.35);
+        }
+
+        td {
+          display: flex;
+          justify-content: space-between;
+          gap: 1rem;
+          padding: 0.2rem 0;
+          border: 0;
+        }
+
+        td::before {
+          content: attr(data-label);
+          color: var(--muted);
+        }
+
+        td:first-child {
+          font-weight: 600;
+        }
+
+        td:first-child::before {
+          content: '';
+        }
+      }
+      h1, h2, h3, p, li, td { overflow-wrap: break-word; }
+    </style>
+    <script defer src="https://lumen.borodutch.com/l.js"></script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "TechArticle",
+ "headline": "Telegram'da sesli ileti nasıl metne dönüştürülür",
+ "description": "Telegram'da @voicybot'a sesli ileti veya video not gönderin ya da gruba ekleyin. ~100 dilde Whisper, 100 MB'a kadar dosya; tek seferlik bağış $6.99'dan başlar.",
+ "url": "https://voicybot.com/tr/voice-message-to-text/",
+ "image": "https://voicybot.com/og/tr.jpg",
+ "datePublished": "2026-11-05",
+ "dateModified": "2026-11-26",
+ "inLanguage": "tr",
+ "author": {
+  "@type": "Person",
+  "name": "Nikita Kolmogorov",
+  "url": "https://borodutch.com"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Voicy",
+  "url": "https://voicybot.com/tr/"
+ },
+ "mainEntityOfPage": "https://voicybot.com/tr/voice-message-to-text/"
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "tr",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Hiçbir şey yüklemeden bir Telegram sesli iletisini metne dönüştürebilir miyim?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Evet. Voicy herhangi bir kurulum gerektirmeden doğrudan Telegram içinde çalışır: Bir sesli iletiyi veya yuvarlak video notu @voicybot'a iletin, botu bir gruba ekleyin ya da başka bir sohbetteki sesli iletiye Telegram Misafir Modu üzerinden @voicybot ile yanıt verin."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Bir grup sohbetindeki sesli iletileri nasıl metne dönüştürebilirim?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "@voicybot'u gruba ekleyin. Yeni gruplarda gelen her sesli ileti varsayılan olarak otomatik metne dönüştürülür; Voicy'nin yalnızca birinin /transcribe ile yanıt vermesini beklediği moda geçmek için /transcribe_all çalıştırın."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Voicy hangi dosyaları metne dönüştürebilir?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "100 MB'a (104.857.600 bayt) kadar sesli iletileri, yuvarlak video notları, ses ve video dosyalarını; ayrıca aralarında .ogg, .opus, .mp3, .m4a, .flac, .wav, .mp4 ve .mov'un da bulunduğu 27 yaygın ses veya video uzantılı belgeyi metne dönüştürür. Yeni bir sohbette sesli iletiler ve video notlar hemen çalışır; ses dosyaları, videolar ve belgeler ise biri /files gönderene kadar kapalı kalır."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Voicy ücretli mi?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Whisper kendi GPU'larımızda çalıştığı için Voicy ücretsiz değildir. Her sohbet, /donate üzerinden yapılan tek seferlik bir bağışla (300 Telegram Stars'tan, Stripe aracılığıyla kartla $6.99'dan başlayan tutarlarla veya borodutch.eth adresine token göndererek) etkinleştirilir. @golden_borodutch aboneleri, bir sohbeti etkinleştirmeden önce kullanıcı başına 50 ücretsiz metin dökümü hakkı alır."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Metin dökümü doğru mu?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Voicy, konuşulan yaklaşık 100 dili otomatik algılayan açık kaynaklı Whisper (large-v3) modelini çalıştırır ve ses hâlâ işlenirken gönderdiği yanıtları taslak olarak etiketler. Yayımlanmış bir doğruluk ölçümümüz olmadığı için isimleri ve sayıları kayıttan tekrar kontrol edin."
+   }
+  }
+ ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Voicy",
+   "item": "https://voicybot.com/tr/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Telegram'da sesli ileti nasıl metne dönüştürülür",
+   "item": "https://voicybot.com/tr/voice-message-to-text/"
+  }
+ ]
+}
+    </script>
+  </head>
+  <body>
+    <main class="doc">
+      <p class="meta"><a href="/tr/">Voicy</a> / Rehber</p>
+      <h1>Telegram'da sesli ileti nasıl metne dönüştürülür</h1>
+      <p>Telegram'da herhangi bir sesli iletiyi veya yuvarlak video notu <a href="https://t.me/voicybot?start=vl1-tr-web">@voicybot</a>'a iletin, botu bir grup sohbetine ekleyin ya da başka bir sohbetteki sesli iletiye <code>@voicybot</code> ile yanıt verin. Voicy kendi GPU'larımızda Whisper (<code>large-v3</code>) çalıştırır, konuşulan yaklaşık 100 dili otomatik algılar, 100 MB'a (104.857.600 bayt) kadar medya kabul eder ve 4.000 karakteri aşan metin dökümlerini art arda yanıtlara böler. Ses dosyaları, videolar ve medya belgeleri de <code>/files</code> ile etkinleştirdiğinizde çalışır.</p>
+      <p>26 Kasım 2026 tarihinde Voicy kaynak koduna göre doğrulandı: Konuşma tanımayı çalıştıran GPU'ların maliyetini biz karşıladığımız için Voicy ücretsiz değildir. Her sohbet, <code>/donate</code> üzerinden yapılan tek seferlik bir bağışla (300 Telegram Stars'tan, kartla $6.99'dan başlayan tutarlarla veya token ile) etkinleştirilir; <a href="https://t.me/golden_borodutch">@golden_borodutch</a> aboneleri öncesinde kullanıcı başına 50 ücretsiz metin dökümü hakkı alır. Telegram Premium'un yerleşik metne dönüştürme düğmesinden farklı olarak Voicy bir gruptaki her sesli iletiyi otomatik olarak metne dönüştürür, 100 MB'a kadar ses ve video dosyalarını işler ve açık kaynaklı, MIT lisanslı bir kod tabanıyla çalışır.</p>
+      <a class="button" href="https://t.me/voicybot?start=vl1-tr-web">Telegram'da aç</a>
+
+      <h2 id="private">Özel sohbette</h2>
+      <ol>
+        <li>Telegram'da <a href="https://t.me/voicybot?start=vl1-tr-web">@voicybot</a>'u açın ve Başlat'a dokunun.</li>
+        <li>Bir sesli ileti veya yuvarlak video not kaydedin ya da iletin. Ses dosyalarını, videoları veya medya belgelerini metne dönüştürmek için önce <code>/files</code> gönderin; çünkü yeni sohbetlerde dosyalar kapalı başlar.</li>
+        <li>Voicy önce bir işlem durumu mesajı paylaşır, Whisper çalışırken bunu taslak metinle günceller ve ardından nihai metin dökümüyle değiştirir. 4.000 karakterden uzun metin dökümleri art arda iletiler hâlinde devam eder.</li>
+        <li>Sohbet henüz etkinleştirilmemişse (ve 50 metin dökümlük <code>@golden_borodutch</code> hakkınızı kullanmıyorsanız), Voicy etkinleştirme bilgileriyle yanıt verir. Ödeme düğmelerini görmek istediğinizde <code>/donate</code> gönderin.</li>
+      </ol>
+
+      <h2 id="group">Grup sohbetinde</h2>
+      <ol>
+        <li>@voicybot'u gruba ekleyin.</li>
+        <li>Yeni gruplarda otomatik metne dönüştürme açık olarak başlar; yani Voicy gelen her sesli iletiyi ve video notu metne dönüştürür. Bunun yerine manuel moda geçmek için <code>/transcribe_all</code> gönderin; otomatik modu yeniden açmak için tekrar gönderin.</li>
+        <li>Manuel modda herhangi bir sesli iletiye, video nota ya da desteklenen ses veya video dosyasına <code>/transcribe</code> ile yanıt vererek yalnızca o iletiyi metne dönüştürebilirsiniz.</li>
+        <li>Durum mesajlarını ve zaman kodlarını atlamak için <code>/silent</code> (konuşma algılanmadığında da sessiz kalır), bot komutlarını grup yöneticileriyle sınırlamak için <code>/lock</code> ve yöneticiler diğer botlarımız için ara sıra gösterilen düğmeyi (grup başına haftada en fazla bir kez görünür) kapatmak isterse <code>/promos off</code> komutunu kullanın.</li>
+      </ol>
+      <p>Etkinleştirme sohbet başına yapılır; bu nedenle bir grubu etkinleştirmek için o grubun içinde <code>/donate</code> gönderin.</p>
+
+      <h2 id="mention">Voicy'nin üye olmadığı bir sohbette</h2>
+      <p>Bir sesli iletiye, video nota ya da desteklenen bir ses veya video dosyasına <code>@voicybot</code> ile yanıt verin. O sohbette <code>/files</code> hiç çalıştırılmamış olsa bile Voicy, Telegram'ın Misafir Modu üzerinden satır içi yanıt verir. Misafir Modu 4.000 karakterlik tek bir yanıtla sınırlıdır; metin dökümü bundan uzunsa Voicy sonunu kırpar ve tam metin için botu sohbete eklemenizi veya doğrudan ona ileti göndermenizi söyler.</p>
+
+      <h2 id="files">Voicy neleri kabul eder</h2>
+      <table>
+        <thead>
+          <tr><th>Tür</th><th>Kabul edilir</th><th>Önce /files gerekir</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Sesli ileti</td><td data-label="Kabul edilir">Evet</td><td data-label="Önce /files gerekir">Hayır</td></tr>
+          <tr><td>Video not (yuvarlak)</td><td data-label="Kabul edilir">Evet</td><td data-label="Önce /files gerekir">Hayır</td></tr>
+          <tr><td>Ses dosyası</td><td data-label="Kabul edilir">Evet</td><td data-label="Önce /files gerekir">Evet</td></tr>
+          <tr><td>Video</td><td data-label="Kabul edilir">Evet</td><td data-label="Önce /files gerekir">Evet</td></tr>
+          <tr><td>Belge (.ogg, .mp3, .m4a, .opus, .mp4 ve benzerleri)</td><td data-label="Kabul edilir">Evet</td><td data-label="Önce /files gerekir">Evet</td></tr>
+          <tr><td>Belge (.pdf, .txt, .zip)</td><td data-label="Kabul edilir">Hayır</td><td data-label="Önce /files gerekir">Geçerli değil</td></tr>
+          <tr><td>Fotoğraf veya metin</td><td data-label="Kabul edilir">Hayır</td><td data-label="Önce /files gerekir">Geçerli değil</td></tr>
+        </tbody>
+      </table>
+      <p>Kabul edilen uzantılar (toplam 27 adet): .3gp, .3gpp, .aac, .aif, .aifc, .aiff, .amr, .avi, .flac, .m4a, .m4b, .m4v, .mka, .mkv, .mov, .mp3, .mp4, .mpeg, .mpg, .oga, .ogg, .opus, .wav, .wave, .weba, .webm ve .wma. Bu uzantılardan birini taşımayan bir belge, Telegram tarafından <code>audio/*</code>, <code>video/*</code>, <code>application/ogg</code> veya <code>application/mp4</code> MIME türüyle etiketlenmişse yine de kabul edilir. Müzik ağırlıklı grupların metin dökümleriyle dolmaması için yeni sohbetlerde dosyalar kapalı başlar; <code>/files</code> göndererek dosyaları açıp kapatabilirsiniz. Desteklenen bir dosyaya doğrudan <code>/transcribe</code> ile yanıt verdiğinizde ya da Misafir Modu'nda <code>@voicybot</code>'u etiketlediğinizde dosya her durumda metne dönüştürülür.</p>
+
+      <h2 id="limits">Bilmeniz gereken sınırlar</h2>
+      <ul>
+        <li><strong>Dosya boyutu:</strong> 100 MB'a (104.857.600 bayt) kadar. 104.857.601 baytta Voicy dosyayı reddeder ve 100 MB üzerindeki dosyaların desteklenmediğini bildirir.</li>
+        <li><strong>Metin dökümü uzunluğu:</strong> Normal yanıtlar her 4.000 karakterde bir bölünür. Misafir Modu yanıtları 4.000 karakterlik tek bir iletiyle sınırlıdır.</li>
+        <li><strong>Kuyruk:</strong> Etkinleştirilmemiş bir sohbette aynı anda en fazla 10 aktif iş bekleyebilir; önceki iletiler tamamlanana kadar on birinci istek, kuyruğun dolu olduğuna dair bir yanıt alır. Etkinleştirilmiş sohbetler (ve özel sohbeti etkinleştirilmiş bir kullanıcının istekleri) bu sınırdan muaftır; aynı Telegram dosyasının eş zamanlı kopyaları tek bir işte birleştirilir.</li>
+        <li><strong>Önbellek ve temizlik:</strong> Aynı Telegram dosyasını 10 gün içinde yeniden gönderdiğinizde Whisper tekrar çalıştırılmaz, önbellekteki metin dökümü anında gönderilir (ve 50 ücretsiz metin dökümü hakkınızdan düşmez). Worker üzerinde her iş için indirilen medya ve metin dökümü dosyası, yanıt teslim edildikten hemen sonra diskten silinir.</li>
+        <li><strong>Diller:</strong> <code>/language</code> komutu, bot arayüz dilini 6 seçenekten (İngilizce, Almanca, İspanyolca, Portekizce, Rusça ve Ukraynaca) biriyle değiştirir. Whisper konuşulan dili yaklaşık 100 dil arasından her zaman otomatik algılar; tanıma dilini zorunlu kılan bir komut yoktur.</li>
+      </ul>
+
+      <h2 id="cost">Ücretlendirme</h2>
+      <p>Konuşma tanıma, ücretsiz bir üçüncü taraf planı yerine kendi GPU worker'larımızda çalıştığından her sohbetin etkin kalması için tek seferlik bir bağış gerekir. Etkinleştirmek istediğiniz sohbette <code>/donate</code> gönderin: Yerleşik düğmeler Telegram Stars kademeleri (300, 500 veya 1.000 Stars) ve Stripe kart kademeleri ($6.99, $9.99, $12.99 veya $15.99) sunar; ayrıca <code>/donate 15.69</code> gibi bir komutla $6.99'dan başlayan özel bir kart tutarı seçebilir veya <code>borodutch.eth</code> adresine en az $6.99 değerinde token gönderebilirsiniz. Bağışlar her seferinde tek bir sohbeti etkinleştirir; bu nedenle özel sohbet ve grup ayrı ayrı etkinleştirilir. <a href="https://t.me/golden_borodutch">@golden_borodutch</a> aboneleri, bir sohbeti etkinleştirmeden önce kullanıcı başına 50 ücretsiz metin dökümü hakkı alır.</p>
+
+      <h2 id="tested">Neler nasıl doğrulandı</h2>
+      <p class="meta">26 Kasım 2026 tarihinde, Node.js v22.23.5 üzerinde Voicy kaynak kodunun 010c0c3 (main) commit'ine göre doğrulandı.</p>
+      <p>Botun ileti işleyicilerini, sohbet şeması varsayılanlarını, bağış etkinleştirme kodunu, worker temizlik mantığını ve İngilizce metinleri inceledim; ardından Voicy'nin kendi TypeScript kontrol ve biçimlendirme işlevlerini Node.js v22.23.5 üzerinde çalıştırdım: <code>transcribableMediaFromMessage</code> işlevinden 15 örnek ileti geçirdim (<code>x.OGG</code> ve MIME etiketli <code>audio/ogg</code> belgeleri geçti; <code>x.pdf</code>, <code>x.txt</code>, <code>a.zip</code> ve düz metin yok sayıldı), <code>isMediaTooLarge</code> içindeki tam bayt sınırını (104.857.600 geçti, 104.857.601 reddedildi) ve 4.000 ve 4.001 karakterde, sessiz mod zaman kodlarıyla ve zaman kodları olmadan <code>splitTelegramText</code> ile <code>transcriptTextFromParts</code> işlevlerini test ettim. Bu makineden <code>@voicybot</code>'a canlı ses göndermediğim için yanıt süresi ve kelime doğruluğu burada ölçülmedi. İncelenen tüm dosyalar <a href="https://github.com/backmeupplz/voicy">GitHub deposunda</a> herkese açıktır.</p>
+
+      <h2 id="faq">Sorular</h2>
+      <h3>Hiçbir şey yüklemeden bir Telegram sesli iletisini metne dönüştürebilir miyim?</h3>
+      <p>Evet. Voicy herhangi bir kurulum gerektirmeden doğrudan Telegram içinde çalışır: Bir sesli iletiyi veya yuvarlak video notu @voicybot'a iletin, botu bir gruba ekleyin ya da başka bir sohbetteki sesli iletiye Telegram Misafir Modu üzerinden @voicybot ile yanıt verin.</p>
+      <h3>Bir grup sohbetindeki sesli iletileri nasıl metne dönüştürebilirim?</h3>
+      <p>@voicybot'u gruba ekleyin. Yeni gruplarda gelen her sesli ileti varsayılan olarak otomatik metne dönüştürülür; Voicy'nin yalnızca birinin /transcribe ile yanıt vermesini beklediği moda geçmek için /transcribe_all çalıştırın.</p>
+      <h3>Voicy hangi dosyaları metne dönüştürebilir?</h3>
+      <p>100 MB'a (104.857.600 bayt) kadar sesli iletileri, yuvarlak video notları, ses ve video dosyalarını; ayrıca aralarında .ogg, .opus, .mp3, .m4a, .flac, .wav, .mp4 ve .mov'un da bulunduğu 27 yaygın ses veya video uzantılı belgeyi metne dönüştürür. Yeni bir sohbette sesli iletiler ve video notlar hemen çalışır; ses dosyaları, videolar ve belgeler ise biri /files gönderene kadar kapalı kalır.</p>
+      <h3>Voicy ücretli mi?</h3>
+      <p>Whisper kendi GPU'larımızda çalıştığı için Voicy ücretsiz değildir. Her sohbet, /donate üzerinden yapılan tek seferlik bir bağışla (300 Telegram Stars'tan, Stripe aracılığıyla kartla $6.99'dan başlayan tutarlarla veya borodutch.eth adresine token göndererek) etkinleştirilir. @golden_borodutch aboneleri, bir sohbeti etkinleştirmeden önce kullanıcı başına 50 ücretsiz metin dökümü hakkı alır.</p>
+      <h3>Metin dökümü doğru mu?</h3>
+      <p>Voicy, konuşulan yaklaşık 100 dili otomatik algılayan açık kaynaklı Whisper (large-v3) modelini çalıştırır ve ses hâlâ işlenirken gönderdiği yanıtları taslak olarak etiketler. Yayımlanmış bir doğruluk ölçümümüz olmadığı için isimleri ve sayıları kayıttan tekrar kontrol edin.</p>
+    </main>
+    <footer>
+      <nav class="langs" aria-label="Dil"><a href="/voice-message-to-text/" hreflang="en" lang="en">English</a> · <a href="/ru/voice-message-to-text/" hreflang="ru" lang="ru">Русский</a> · <a href="/uk/voice-message-to-text/" hreflang="uk" lang="uk">Українська</a> · <a href="/es/voice-message-to-text/" hreflang="es" lang="es">Español</a> · <a href="/pt/voice-message-to-text/" hreflang="pt" lang="pt">Português</a> · <a href="/de/voice-message-to-text/" hreflang="de" lang="de">Deutsch</a> · <a href="/tr/voice-message-to-text/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></nav>
+      <a href="/tr/">Voicy ana sayfası</a> · <a href="https://github.com/backmeupplz/voicy">Açık kaynak</a> · İstatistikler: <a href="https://borodutch.com">borodutch.com</a>
+    </footer>
+  </body>
+</html>
